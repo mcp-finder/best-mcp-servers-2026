@@ -234,6 +234,7 @@ One MCP server gives the LLM access to 200+ other models via OpenRouter. Useful 
 - **ElevenLabs MCP** — TTS generation
 - **Replicate MCP** — Image / video / audio generation
 - **Hugging Face MCP** — Model and dataset metadata
+- **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — List voice models, generate speech and retrieve a batch of audio tasks through the paid Ace Data Cloud API.
 
 ---
 
